@@ -47,23 +47,9 @@ portfolio/
 
 ## Personalizacja
 
-### Zmień dane kontaktowe
-W `components/Contact.tsx`:
-```tsx
-<a href="mailto:TWOJ@EMAIL.COM">TWOJ@EMAIL.COM</a>
-```
-
 ### Dodaj projekty do portfolio
 W `components/Portfolio.tsx` — duplikuj strukturę bento grid.
 
-### Zmień kolory akcentu
-W `app/globals.css`:
-```css
-:root {
-  --cyan: #00f5ff;    /* zmień na swój kolor */
-  --purple: #a855f7;  /* zmień na swój kolor */
-}
-```
 
 ### Deployment (Vercel)
 ```bash
